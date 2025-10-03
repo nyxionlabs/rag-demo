@@ -16,7 +16,7 @@ from typing import List, Dict, Any
 
 import numpy as np
 from sklearn.metrics.pairwise import cosine_similarity
-
+ # AIzaSyD17tAA1QiJlGrzQXgjKc4OShU_sF2_UAI'
 # --- DEV-ONLY TOKENS --------------------------------
 GOOGLE_API_KEY = 'AIzaSyD17tAA1QiJlGrzQXgjKc4OShU_sF2_UAI'  # <<< put your dev key here
 GEMINI_MODEL = "gemini-1.5-flash"  # or "gemini-1.5-pro" for better quality
